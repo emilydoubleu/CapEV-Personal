@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" style="--green-800:#00264c;--accent:#2abc00;">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact CapEV — Get in touch about EV charging</title>
+<meta name="description" content="Hosting EV chargers at your property? Driver looking for help? Contact CapEV — we respond within one business day.">
+<link rel="canonical" href="https://capevgroup.com/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact CapEV">
+<meta property="og:description" content="Hosting EV chargers at your property? Driver looking for help? We respond within one business day.">
+<meta property="og:url" content="https://capevgroup.com/contact.html">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container nav-inner">
+    <a class="logo" href="index.html" style="display:inline-flex;flex-direction:column;align-items:flex-start;gap:4px">
+      <img src="assets/cap-ev-logo-white.png" alt="CapEV" style="height:28px;display:block">
+      <span class="logo-energy" aria-hidden="true"><span class="logo-energy-dot"></span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="locations.html">Locations</a>
+      <a href="map.html">Charger Map</a>
+      <a class="btn btn-primary cta" href="contact.html" style="color:#fff;background:rgb(42,188,0);height:44px;padding:0 28px;font-size:15px;letter-spacing:0.02em">Contact us</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<section style="padding:100px 0 40px">
+  <div class="container" style="max-width:720px;text-align:center">
+    <div class="eyebrow">Get in touch</div>
+    <h1 class="h-display" style="font-size:clamp(48px,7vw,88px);margin:16px 0 24px;font-family:Montserrat;font-weight:900;color:rgb(0,38,76)">
+      Let's <em style="font-style:italic;color:rgb(42,188,0)">talk.</em>
+    </h1>
+    <p style="font-size:18px;color:var(--ink-2);line-height:1.6;margin-bottom:0">
+      Hosting EV chargers at your property? Driver looking for help? We respond within one business day.
+    </p>
+  </div>
+</section>
+
+<section style="padding:0 0 80px">
+  <div class="container" style="max-width:640px">
+    <div id="contact-success" class="contact-success" style="display:none">
+      <div class="contact-success-icon">✓</div>
+      <h2 style="font-family:Montserrat;font-weight:900;color:rgb(0,38,76);margin:0 0 12px">Thanks, <span id="contact-success-name"></span>!</h2>
+      <p style="color:var(--ink-2);font-size:16px">We've received your message and will be in touch within one business day.</p>
+    </div>
+
+    <form id="contact-form" class="contact-form" name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" novalidate>
+      <!-- Netlify needs this hidden field for AJAX submissions -->
+      <input type="hidden" name="form-name" value="contact">
+      <!-- Honeypot: real users won't fill this; bots usually will -->
+      <p style="position:absolute;left:-9999px;height:0;overflow:hidden" aria-hidden="true"><label>Don't fill this out: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <div class="form-row">
+        <div class="form-field" data-field="firstName">
+          <label>First name <span class="req">*</span></label>
+          <input class="input" type="text" name="firstName" required>
+          <span class="err-msg"></span>
+        </div>
+        <div class="form-field" data-field="lastName">
+          <label>Last name <span class="req">*</span></label>
+          <input class="input" type="text" name="lastName" required>
+          <span class="err-msg"></span>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field" data-field="email">
+          <label>Email address <span class="req">*</span></label>
+          <input class="input" type="email" name="email" required>
+          <span class="err-msg"></span>
+        </div>
+        <div class="form-field" data-field="phone">
+          <label>Phone number <span class="req">*</span></label>
+          <input class="input" type="tel" name="phone" required>
+          <span class="err-msg"></span>
+        </div>
+      </div>
+      <div class="form-field">
+        <label>Message <span style="color:var(--ink-3);font-weight:400">(optional)</span></label>
+        <textarea class="input" name="message" rows="4" placeholder="Tell us about your property or how we can help…"></textarea>
+      </div>
+      <div data-field="consent">
+        <label class="consent">
+          <input type="checkbox" name="consent">
+          <span>I consent to be contacted by CapEV by email or phone regarding my inquiry. I understand my information will be handled in accordance with CapEV's privacy practices and that I may unsubscribe at any time. <span class="req">*</span></span>
+        </label>
+        <span class="err-msg" style="display:block;margin-top:4px"></span>
+      </div>
+      <div id="contact-error" style="display:none;background:#fff5f5;border:1px solid #d23030;color:#d23030;padding:12px 14px;border-radius:8px;font-size:14px">
+        Couldn't send your message. Please try again, or email us directly at info@capevgroup.com.
+      </div>
+      <button type="submit" class="btn btn-accent" style="height:56px;font-size:16px;margin-top:8px;background-color:rgb(42,188,0);color:#fff">Submit</button>
+    </form>
+
+    <div class="contact-email">
+      <div style="color:var(--ink-3);font-size:13px;margin-bottom:8px">Or email us directly</div>
+      <a href="mailto:info@capevgroup.com" style="color:rgb(0,38,76);font-size:18px;font-weight:600;text-decoration:none">info@capevgroup.com</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer" style="background:rgb(0,38,76)">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="index.html" style="color:#fff;margin-bottom:16px;display:inline-block"><img src="assets/cap-ev-logo-white.png" alt="CapEV" style="height:32px;display:block"></a>
+        <p class="brand-blurb" style="color:#fff">Convenient and efficient EV charging at premier residential and commercial properties across North America.</p>
+      </div>
+      <div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="locations.html">Locations</a></li><li><a href="map.html">Charger Map</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="mailto:info@capevgroup.com">info@capevgroup.com</a></li><li><a href="contact.html">Become a host</a></li></ul></div>
+      <div><h4>Follow</h4><ul><li><a href="https://www.linkedin.com/company/capev-group" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CapEV Group. All rights reserved.</span>
+      <span>Powered by clean infrastructure.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/nav.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

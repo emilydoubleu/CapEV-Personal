@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" style="--green-800:#00264c;--accent:#2abc00;">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Locations — All CapEV Charging Sites Across North America</title>
+<meta name="description" content="Browse CapEV's 49+ charging locations across British Columbia, Toronto, and California. Filter by city, view directions, and find a charger near you.">
+<link rel="canonical" href="https://capevgroup.com/locations.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CapEV Locations — All Charging Sites">
+<meta property="og:description" content="49+ charging locations across British Columbia, Toronto, and California.">
+<meta property="og:url" content="https://capevgroup.com/locations.html">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container nav-inner">
+    <a class="logo" href="index.html" style="display:inline-flex;flex-direction:column;align-items:flex-start;gap:4px">
+      <img src="assets/cap-ev-logo-white.png" alt="CapEV" style="height:28px;display:block">
+      <span class="logo-energy" aria-hidden="true"><span class="logo-energy-dot"></span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="locations.html" class="active">Locations</a>
+      <a href="map.html">Charger Map</a>
+      <a class="btn btn-primary cta" href="contact.html" style="color:#fff;background:rgb(42,188,0);height:44px;padding:0 28px;font-size:15px;letter-spacing:0.02em">Contact us</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<section style="padding:80px 0 40px;background:rgb(0,38,76);color:#fff;position:relative;overflow:hidden">
+  <div aria-hidden="true" style="position:absolute;inset:0;background-image:url(assets/locations-hero-bg.jpg);background-size:cover;background-position:center 35%;opacity:0.35"></div>
+  <div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,38,76,0.55) 0%,rgba(0,38,76,0.85) 100%)"></div>
+  <div class="container" style="position:relative">
+    <div class="eyebrow" style="color:rgb(42,188,0)">All locations</div>
+    <h1 class="h-display" style="font-size:clamp(40px,6vw,80px);margin:12px 0 24px;max-width:800px;font-family:Montserrat;font-weight:900">
+      <span id="hero-loc-count">49</span> locations across<br><span id="hero-city-count">20</span> cities.
+    </h1>
+    <p style="font-size:18px;color:rgba(255,255,255,0.75);max-width:600px;margin:0">
+      Convenient, efficient charging at premier residential and commercial properties across North America.
+    </p>
+  </div>
+</section>
+
+<section class="section-tight" style="background:#fff;border-bottom:1px solid var(--line)">
+  <div class="container">
+    <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
+      <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center">
+        <div style="display:flex;gap:0;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff">
+          <button data-country="Canada" style="padding:10px 22px;border:none;background:rgb(0,38,76);color:#fff;font-weight:600;font-size:14px;cursor:pointer;transition:background 160ms ease,color 160ms ease;font-family:Montserrat">Canada</button>
+          <button data-country="USA" style="padding:10px 22px;border:none;background:transparent;color:var(--ink-1);font-weight:600;font-size:14px;cursor:pointer;transition:background 160ms ease,color 160ms ease;font-family:Montserrat">USA</button>
+        </div>
+        <label style="display:flex;align-items:center;gap:10px;font-size:14px;color:var(--ink-3)">
+          <span style="font-weight:600;color:var(--ink-1)">City</span>
+          <select id="city-select" style="padding:10px 36px 10px 14px;border-radius:999px;border:1px solid var(--line);background:#fff url('data:image/svg+xml;utf8,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;12&quot; height=&quot;12&quot; viewBox=&quot;0 0 12 12&quot;><path d=&quot;M2 4l4 4 4-4&quot; stroke=&quot;%2300264c&quot; stroke-width=&quot;1.6&quot; fill=&quot;none&quot;/></svg>') no-repeat right 14px center;font-size:14px;font-weight:600;color:var(--ink-1);cursor:pointer;appearance:none;-webkit-appearance:none;font-family:Montserrat;min-width:200px"></select>
+        </label>
+        <span id="loc-count" class="mono" style="font-size:12px;color:var(--ink-3)">— locations</span>
+      </div>
+      <a class="chip" href="map.html" style="background:var(--accent);border-color:var(--accent);color:#fff">View on map →</a>
+    </div>
+  </div>
+</section>
+
+<div id="loc-sections"></div>
+
+</main>
+
+<footer class="footer" style="background:rgb(0,38,76)">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="index.html" style="color:#fff;margin-bottom:16px;display:inline-block"><img src="assets/cap-ev-logo-white.png" alt="CapEV" style="height:32px;display:block"></a>
+        <p class="brand-blurb" style="color:#fff">Convenient and efficient EV charging at premier residential and commercial properties across North America.</p>
+      </div>
+      <div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="locations.html">Locations</a></li><li><a href="map.html">Charger Map</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="mailto:info@capevgroup.com">info@capevgroup.com</a></li><li><a href="contact.html">Become a host</a></li></ul></div>
+      <div><h4>Follow</h4><ul><li><a href="https://www.linkedin.com/company/capev-group" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CapEV Group. All rights reserved.</span>
+      <span>Powered by clean infrastructure.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/chargers.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/locations.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Deploy tooling
+.vercel/
+.netlify/
+node_modules/
+
+# Local Claude config
+.claude/
